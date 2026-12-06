@@ -315,7 +315,7 @@ export default function LanyardBadge({
   subtitle = "Special Birthday Edition",
   name = "Yin Kaining Tanya",
   role = "Birthday Girl · VIP",
-  photoUrl = "/ref/girl.jpg",
+  photoUrl = "/ref/girl10.jpg",
   strapText = "happy birthday yin kaining tanya",
   strapLabel = "VIP PASS",
   strapColor = "#141312",
