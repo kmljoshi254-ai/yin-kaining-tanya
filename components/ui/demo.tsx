@@ -187,7 +187,7 @@ export default function DemoOne() {
       <img
         src="/ref/girl2.jpg"
         alt="Birthday Girl Sweety"
-        className="absolute inset-0 w-full h-full object-cover object-[center_20%]"
+        className="absolute inset-0 w-full h-full object-contain object-[center_20%]"
       />
 
       {/* The Scratchable White Ink Mask with Text Painted Directly On It */}
