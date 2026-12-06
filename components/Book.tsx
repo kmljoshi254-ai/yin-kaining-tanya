@@ -32,7 +32,7 @@ import MagazineVideoModal from "./MagazineVideoModal";
  * ------------------------------------------------------------------ */
 export const COVER_CONFIG = {
   // Birthday Girl Image from /ref
-  coverImage: "/ref/girl.jpg",
+  coverImage: "/ref/girl9.jpg",
   imagePosition: "center 20%",
   // Crisp natural editorial grade
   imageFilter: "contrast(102%) brightness(102%) saturate(102%)",
